@@ -15,6 +15,7 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] Memory bank documentation
 - [x] Recipe system for common features
 - [x] Special-design glassmorphism/neon calculator (`src/components/Calculator.tsx`)
+- [x] PWA support: manifest.json, icons (192/512px), next-pwa config, layout meta tags
 
 ## Current Structure
 
@@ -24,6 +25,9 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 | `src/app/layout.tsx` | Root layout | ✅ Ready |
 | `src/app/globals.css` | Global styles | ✅ Ready |
 | `src/components/Calculator.tsx` | Glassmorphism neon calculator | ✅ Ready |
+| `public/manifest.json` | PWA web app manifest | ✅ Ready |
+| `public/icons/` | PWA icons (192px, 512px) | ✅ Ready |
+| `src/types/next-pwa.d.ts` | TypeScript declaration for next-pwa | ✅ Ready |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
 
 ## Current Focus
@@ -88,3 +92,4 @@ export async function GET() {
 |------|---------|
 | Initial | Template created with base setup |
 | 2026-03-25 | Added special-design glassmorphism/neon calculator |
+| 2026-03-25 | Added PWA support (installable app) with manifest, icons, next-pwa |
